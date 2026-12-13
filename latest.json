@@ -1,27 +1,27 @@
 {
-  "version": "0.2.42",
-  "published": "2026-12-07",
-  "notes": "布偶猫全视角重绘升级与毛领平滑衔接；豹猫/狸花猫鼻梁与对峙淡出鼻子优化；修复 macOS 12 误报连接未完成横幅；新增 Windows WebView2 渲染崩溃自动恢复与诊断日志",
+  "version": "0.2.44",
+  "published": "2026-12-13",
+  "notes": "新增 Party Time 打碟表演模式与双操作台切换动画；新增三花猫、蓝猫、蓝白猫；新增 F1–F12 功能键、右侧数字小键盘、重启菜单与请作者喝咖啡页面；优化全系列毛色过渡、狸花/豹猫流畅度与换班前腿层级；修复 Win10 置顶与检查更新、多屏 DPI/ARM64 黑底及 macOS 多屏拖动与底部菜单滚动。",
   "assets": {
     "macos-arm64": {
-      "file": "Clack-Clack-0.2.42-macOS-arm64.dmg",
-      "sha256": "9873b5ec772cfcd18f26b9d94be2ddd90747ea471b0c809db362f386b63a3505",
-      "size": 3515103
+      "file": "Clack-Clack-0.2.44-macOS-arm64.dmg",
+      "sha256": "c2ae2760270e43f44f964495e1c84a7e470e1b995a3eca0a63c56fc8cd64e0a7",
+      "size": 3593167
     },
     "macos-intel": {
-      "file": "Clack-Clack-0.2.42-macOS-intel.dmg",
-      "sha256": "9d75cde15aa791edb8463faa1bef2a3024042300bc7cb5ddcb889644a19411be",
-      "size": 3810291
+      "file": "Clack-Clack-0.2.44-macOS-intel.dmg",
+      "sha256": "e5982141a2a7247f0b9d898584163ab6e3d6b8fbf7eb2564d0734d14e246695c",
+      "size": 3886105
     },
     "windows-x64": {
-      "file": "Clack-Clack-0.2.42-Windows-x64-setup.exe",
-      "sha256": "f6909de08b7544e4451be859ba8b8e633ce93d70adcdf9a8ef7f7bed7651a0a5",
-      "size": 2737381
+      "file": "Clack-Clack-0.2.44-Windows-x64-setup.exe",
+      "sha256": "375e23b0d2eafa8419914f1c77fb1b22bb997dede13b207eb899ca4633f146d5",
+      "size": 2808522
     },
     "windows7-x64": {
-      "file": "Clack-Clack-0.2.42-Windows7-x64-setup.exe",
-      "sha256": "efb02dcc57d141d9cb88ba6c1ac3579b3040c40b4a66a9481a4352b3ac4a877c",
-      "size": 156707652
+      "file": "Clack-Clack-0.2.44-Windows7-x64-setup.exe",
+      "sha256": "fb7bd58791ec287ce38707dfe2e5761098cf91f99a7692a7e22cec2a062363bb",
+      "size": 156818517
     }
   }
 }
